@@ -13,148 +13,125 @@ function App() {
   return (
     <>
       <div class="w-screen h-screen overflow-hidden relative before:block before:absolute before:bg-black before:h-full before:w-full before:top-0 before:left-0 before:z-10 before:opacity-30">
-        <img
-          src="https://picsum.photos/seed/picsum/1900/850"
-          class="absolute top-0 left-0 min-h-full ob"
+        <img         
+          src="https://t4.ftcdn.net/jpg/02/41/73/29/360_F_241732988_focpM4WbTGh0YISbtVLVq109p2KyOFIt.jpg"
+          class="absolute top-0 left-0 min-h-full object-cover"
           alt=""
         />
         <div class="relative z-20 max-w-screen-lg mx-auto grid grid-cols-12 h-full items-center">
           <div class="col-span-6">
-            <span class="uppercase text-white text-xs font-bold mb-2 block">
-              WE ARE EXPERTS
+            <span class="uppercase text-white hover:text-gray-300 text-xs font-bold mb-2 block">
+              WE ARE MODEL
             </span>
-            <h1 class="text-white font-extrabold text-5xl mb-8">
-              Sorry teacher, i didn't focus on deisgn
+            <h1 class="text-white  hover:text-gray-300 font-extrabold text-5xl mb-8">
+             In Fashion Modeling & Styling
             </h1>
-            <p class="text-stone-100 text-base">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            <p class="text-stone-100 text-base  hover:text-gray-300">
+              Elevate Your Brand with Our Top Models
             </p>
-            <button class="mt-8 text-white uppercase py-4 text-base font-light px-10 border border-white hover:bg-white hover:bg-opacity-10">
-              Get started
+            <button class="mt-8  text-white uppercase py-4 text-base font-bold px-10 border border-white hover:bg-white hover:text-black hover:bg-opacity-10">
+              Beautiful Fashion Begins with the Right Model
             </button>
           </div>
         </div>
       </div>
-      <div class="bg-[#f7d0b6] py-20">
-        <div class="max-w-screen-lg mx-auto flex justify-between items-center">
-          <div class="max-w-xl">
-            <h2 class="font-black text-sky-950 text-3xl mb-4">
-              As the leading experts in this field, we're in over 90 countries
-            </h2>
-            <p class="text-base text-sky-950">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
-            </p>
-          </div>
-          <button class="text-sky-950 uppercase py-3 text-base px-10 border border-sky-950 hover:bg-sky-950 hover:bg-opacity-10">
-            Get started
-          </button>
-        </div>
-      </div>
-      <div class="py-12 relative overflow-hidden bg-white">
-        <div class="grid grid-cols-2 max-w-screen-lg mx-auto">
-          <div class="w-full flex flex-col items-end pr-16">
-            <h2 class="text-[#64618C] font-bold text-2xl max-w-xs text-right mb-12 mt-10">
-              Whether you need Assistance
-            </h2>
-            <div class="h-full mt-auto overflow-hidden relative">
-              <img
-                src="https://picsum.photos/800/600"
-                class="h-full w-full object-contain"
-                alt=""
-              />
-            </div>
-          </div>
 
-          <div class="py-20 bg-slate-100 relative before:absolute before:h-full before:w-screen before:bg-sky-950 before:top-0  overflow-hidden">
-            <div class="relative z-20 pl-12">
-              <h2 class="text-[#f7d0b6] font-black text-5xl leading-snug mb-10">
-                Finpoint is here <br />
-                to help you
-              </h2>
-              <p class="text-white text-sm">
-                Purus in massa tempor nec. Magna etiam tempor orci eu lobortis
-                elementum nibh tellus molestie. Faucibus ornare suspendisse sed
-                nisi lacus sed viverra. Diam in arcu cursus euismod quis viverra
-                nibh cras pulvinar.
+
+
+
+<section className="relative py-24 bg-gradient-to-b from-white to-gray-100 dark:from-gray-900 dark:to-gray-800 text-center overflow-hidden">
+  {/* Decorative Background Circle */}
+  <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-72 h-72 rounded-full bg-[#f2f2ff] dark:bg-[#a4a4eb] opacity-20 blur-3xl pointer-events-none z-0" />
+
+  <div className="relative z-10 max-w-3xl mx-auto px-4">
+    <h2 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-gray-900 dark:text-white leading-tight">
+      Discover Our
+      <br />
+      <span className="text-[#4f46e5] dark:text-[#818cf8]">New Collections</span>
+    </h2>
+
+    <p className="mt-6 text-lg sm:text-xl text-gray-600 dark:text-gray-300">
+      Explore the newest arrivals in phones, electronics, fashion, and accessories — carefully curated for modern lifestyles.
+    </p>
+
+    <p className="mt-4 text-lg sm:text-xl text-gray-600 dark:text-gray-300">
+      Enjoy fresh trends, exclusive deals, and seamless shopping — all in one place.
+    </p>
+
+    <div className="mt-10">
+      <button className="px-8 py-4 bg-[#4f46e5] hover:bg-[#4338ca] text-white text-base sm:text-lg font-semibold rounded-full shadow-lg transition duration-300">
+        Explore Collections
+      </button>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+   
+
+      <section className="bg-white dark:bg-gray-900">
+        <div className="max-w-screen-xl mx-auto grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 gap-4 px-4">
+          <div className="relative rounded-lg overflow-hidden group">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwF4i45_kkGexMF6vfZPQnoX5hw1idsnVokBXXg__lvu9YAUmTCfRWXNy9MgtugIyU4Rg&usqp=CAU"
+              alt="HeadPhone"
+              className="w-full h-[270px] object-cover object-top rounded-lg transform group-hover:scale-105 transition duration-300 ease-in-out"
+            />
+            <div className="absolute bottom-4 left-4 right-4 bg-white p-4 rounded-lg text-center shadow-md z-10 md:inset-0 md:flex md:flex-col md:justify-end md:p-6 md:text-black md:bg-transparent md:text-left">
+              <p className="text-2xl font-bold mb-1">
+                <span className="text-blue-600">Phone</span>
               </p>
-              <button class="mt-8 text-white uppercase py-3 text-sm px-10 border border-white hover:bg-white hover:bg-opacity-10">
-                Talk with expert
-              </button>
+              <p className="text-sm font-semibold text-gray-800">NEW ARRIVALS</p>
             </div>
           </div>
-        </div>
-      </div>
 
-      <div class="py-4 relative overflow-hidden bg-white">
-        <div class="grid grid-cols-2 max-w-screen-lg mx-auto">
-          <div class="py-20 bg-slate-100 relative before:absolute before:h-full before:w-screen before:bg-[#f7d0b6] before:top-0 before:right-0">
-            <div class="relative z-20 pl-12">
-              <h2 class="text-sky-950 font-black text-5xl leading-snug mb-10">
-                Finpoint is here <br />
-                to help you
-              </h2>
-              <p class="text-sky-950 text-sm">
-                Purus in massa tempor nec. Magna etiam tempor orci eu lobortis
-                elementum nibh tellus molestie. Faucibus ornare suspendisse sed
-                nisi lacus sed viverra. Diam in arcu cursus euismod quis viverra
-                nibh cras pulvinar.
+          <div className="relative rounded-lg overflow-hidden group">
+            <img
+              src="https://m.media-amazon.com/images/I/51PhU7P41XL.jpg"
+              alt="Tables"
+              className="w-full h-[270px] object-cover rounded-lg transform group-hover:scale-105 transition duration-300 ease-in-out"
+            />
+            <div className="absolute bottom-4 left-4 right-4 bg-white p-4 rounded-lg text-center shadow-md z-10 md:inset-0 md:flex md:flex-col md:justify-end md:p-6 md:text-black md:bg-transparent md:text-left">
+              <p className="text-2xl font-bold mb-1">
+                <span className="text-blue-600">Table</span>
               </p>
-              <button class="mt-8 text-sky-950 uppercase py-3 text-sm px-10 border border-sky-950 hover:bg-white hover:bg-opacity-10">
-                Talk with expert
-              </button>
-            </div>
-          </div>
-          <div class="w-full flex flex-col pl-16">
-            <h2 class="text-[#64618C] font-bold text-2xl max-w-xs text-left mb-12 mt-10">
-              Whether you need Assistance
-            </h2>
-            <div class="h-full mt-auto overflow-hidden relative">
-              <img
-                src="https://picsum.photos/800/600"
-                class="h-full w-full object-contain"
-                alt=""
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="py-12 relative overflow-hidden bg-white">
-        <div class="grid grid-cols-2 max-w-screen-lg mx-auto">
-          <div class="w-full flex flex-col items-end pr-16">
-            <h2 class="text-[#64618C] font-bold text-2xl max-w-xs text-right mb-12 mt-10">
-              Whether you need Assistance
-            </h2>
-            <div class="h-full mt-auto overflow-hidden relative">
-              <img
-                src="https://picsum.photos/800/600"
-                class="h-full w-full object-contain"
-                alt=""
-              />
+              <p className="text-sm font-semibold text-gray-800">NEW ARRIVALS</p>
             </div>
           </div>
 
-          <div class="py-20 bg-slate-100 relative before:absolute before:h-full before:w-screen before:bg-sky-950 before:top-0 before:left-0">
-            <div class="relative z-20 pl-12">
-              <h2 class="text-[#f7d0b6] font-black text-5xl leading-snug mb-10">
-                Finpoint is here <br />
-                to help you
-              </h2>
-              <p class="text-white text-sm">
-                Purus in massa tempor nec. Magna etiam tempor orci eu lobortis
-                elementum nibh tellus molestie. Faucibus ornare suspendisse sed
-                nisi lacus sed viverra. Diam in arcu cursus euismod quis viverra
-                nibh cras pulvinar.
+          {/* Discount Banner */}
+          <div className="sm:h-[200px] md:h-[260px] col-span-full bg-[#e7e7e7] rounded-lg p-8 flex flex-col items-center justify-center text-center relative overflow-hidden">
+            <div className="absolute inset-0 flex items-center justify-center text-center text-[#eeeeee] text-6xl sm:text-8xl md:text-9xl lg:text-[10rem] font-extrabold">
+              DISCOUNT
+            </div>
+            <div className="relative z-10 mt-3">
+              <p className="text-[20px] sm:text-[30px] md:text-[44px] font-bold text-red-600 mb-1">
+                🔥 40% OFF EVERYTHING 🔥{" "}
+                <i className="text-purple-600 font-extralight">
+                  ALL PRODUCTS
+                </i>
               </p>
-              <button class="mt-8 text-white uppercase py-3 text-sm px-10 border border-white hover:bg-white hover:bg-opacity-10">
-                Talk with expert
-              </button>
+              <p className="text-yellow-600 text-sm sm:text-lg">
+              Our Products Are So Amazing — 
+              <span className="text-black">  You Have to See It to Believe It!  </span>
+                Shop Now and Save Big!
+              </p>
             </div>
           </div>
         </div>
-      </div>
+      </section>
+      
+
+     
     </>
   );
 }

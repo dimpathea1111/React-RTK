@@ -69,7 +69,7 @@ export default function ProductDetail() {
               {data?.description}
             </p>
             <p className="text-3xl font-bold text-teal-500">$ {data?.price}</p>
-            <button className="w-[100%] text-white rounded-2xl p-3 mt-5 bg-teal-500 ">
+            <button className="w-[100%] text-white rounded-2xl p-3 mt-5 bg-teal-500 hover:bg-teal-800">
               Add To Card
             </button>
           </div>

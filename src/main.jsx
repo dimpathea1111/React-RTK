@@ -10,7 +10,6 @@ import ProductDetail from "./pages/product/ProductDetail.jsx";
 import Login from "./pages/auth/Login.jsx";
 import RootLayout from "./components/layouts/root-layout.jsx";
 import Register from "./pages/auth/Register.jsx";
-import Register2 from "./pages/auth/Register2.jsx";
 import ProductForm from "./pages/product/ProductForm.jsx";
 
 createRoot(document.getElementById("root")).render(
@@ -26,7 +25,7 @@ createRoot(document.getElementById("root")).render(
             <Route path="/products/:id" element={<ProductDetail />} />
           </Route>
           <Route path="/login" element={<Login />} />
-          <Route path="/register" element={<Register2 />} />
+          <Route path="/register" element={<Register />} />
         </Routes>
       </BrowserRouter>
     </Provider>
